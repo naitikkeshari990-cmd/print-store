@@ -1,0 +1,1 @@
+export const brand = { name: process.env.NEXT_PUBLIC_BRAND_NAME || "Your Brand", email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "hello@example.com", phone: process.env.NEXT_PUBLIC_CONTACT_PHONE || "" };

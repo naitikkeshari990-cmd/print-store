@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@theme { --color-ink:#0c1122; --color-panel:#151c33; --color-line:#29345a; --color-mist:#a5b0cf; --color-cyan:#35dcf2; --color-blue:#3d6bff; --color-violet:#9a6bff; --font-sans:"Figtree",system-ui,sans-serif; }
+body { background:var(--color-ink); color:#eef2ff; }
+h1,h2 { font-family:"Chakra Petch",sans-serif; }
+h2 { font-size:1.75rem; font-weight:700; margin-bottom:1.25rem; }
+section { padding:3rem 0; }
+.layers { background:repeating-linear-gradient(0deg,#1b2545 0 5px,#222e55 5px 6px); }
+.btn { display:inline-block; border-radius:6px; padding:.7rem 1.2rem; background:var(--color-blue); font-weight:600; }
+.build { animation:build 2.4s steps(30) both; } @keyframes build { from { clip-path:inset(100% 0 0 0) } to { clip-path:inset(0) } }
+@media (prefers-reduced-motion:reduce) { .build { animation:none } }
